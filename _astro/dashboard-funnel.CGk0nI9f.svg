@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="1278 657 540 303.75" width="1600" height="900" fill="none"><title>Autogenerate.ai dashboard, close-up: the whole funnel chart, four steps</title><defs><linearGradient id="dfn-g0" x1="1364.18" y1="706.88" x2="1365.5" y2="731.964" gradientUnits="userSpaceOnUse">
+<stop stop-color="#E72870"/>
+<stop offset="0.68" stop-color="#E74F66" stop-opacity="0.302"/>
+<stop offset="1" stop-color="#E76161" stop-opacity="0"/>
+</linearGradient><linearGradient id="dfn-g1" x1="1396.13" y1="769.738" x2="1398.1" y2="793.481" gradientUnits="userSpaceOnUse">
+<stop stop-color="#E72870"/>
+<stop offset="0.68" stop-color="#E74F66" stop-opacity="0.302"/>
+<stop offset="1" stop-color="#E76161" stop-opacity="0"/>
+</linearGradient><linearGradient id="dfn-g2" x1="1422.46" y1="832.256" x2="1425.23" y2="854.32" gradientUnits="userSpaceOnUse">
+<stop stop-color="#E72870"/>
+<stop offset="0.68" stop-color="#E74F66" stop-opacity="0.302"/>
+<stop offset="1" stop-color="#E76161" stop-opacity="0"/>
+</linearGradient><linearGradient id="dfn-g3" x1="1444.09" y1="894.773" x2="1447.8" y2="916.291" gradientUnits="userSpaceOnUse">
+<stop stop-color="#E72870"/>
+<stop offset="0.68" stop-color="#E74F66" stop-opacity="0.302"/>
+<stop offset="1" stop-color="#E76161" stop-opacity="0"/>
+</linearGradient></defs><rect x="1200" y="600" width="800" height="500" fill="#242424"/><path d="M1741.21 653.319H1355.61C1353.58 653.319 1351.93 654.969 1351.93 657.003V994.503C1351.93 996.538 1353.58 998.187 1355.61 998.187H1741.21C1743.25 998.187 1744.9 996.538 1744.9 994.503V657.003C1744.9 654.969 1743.25 653.319 1741.21 653.319Z" fill="#242424"/>
+<path d="M1355.61 653.688H1741.21C1743.04 653.688 1744.53 655.172 1744.53 657.003V994.503C1744.53 996.334 1743.04 997.818 1741.21 997.818H1355.61C1353.78 997.818 1352.3 996.334 1352.3 994.503V657.003C1352.3 655.172 1353.78 653.688 1355.61 653.688Z" stroke-width="0.736806" stroke-linejoin="round" stroke="#333333"/>
+<path d="M1691.5 769.292H1405.33L1374.28 706.88H1722.55L1691.5 769.292Z" fill="url(#dfn-g0)"/>
+<path d="M1374.74 707.589L1405.41 769.265H1691.13L1721.81 707.589H1374.74ZM1373.55 706.853H1723L1691.59 770.002H1404.96L1373.55 706.853Z" fill="#E7416A"/>
+<path d="M1666.39 832.15H1430.11L1404.47 769.738H1692.04L1666.39 832.15Z" fill="url(#dfn-g1)"/>
+<path d="M1405.02 770.107L1430.36 831.782H1666.15L1691.49 770.107H1405.02ZM1403.92 769.37H1692.59L1666.64 832.519H1429.87L1403.92 769.37Z" fill="#E7416A"/>
+<path d="M1645.8 894.668H1450.55L1429.35 832.256H1667L1645.8 894.668Z" fill="url(#dfn-g2)"/>
+<path d="M1429.86 832.625L1450.82 894.3H1645.53L1666.49 832.625H1429.86ZM1428.83 831.888H1667.51L1646.06 895.037H1450.29L1428.83 831.888Z" fill="#E7416A"/>
+<path d="M1628.99 957.186H1467.36L1449.79 894.773H1646.56L1628.99 957.186Z" fill="url(#dfn-g3)"/>
+<path d="M1450.28 895.142L1467.64 956.817H1628.71L1646.07 895.142H1450.28ZM1449.31 894.405H1647.04L1629.27 957.554H1467.08L1449.31 894.405Z" fill="#E7416A"/>
+<text text-anchor="middle" fill="#A9A9A9" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="8.84167"><tspan x="1548" text-anchor="middle" y="730.242">Prospected</tspan></text>
+<text text-anchor="middle" fill="#A9A9A9" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="8.84167"><tspan x="1548" text-anchor="middle" y="792.333">Impressions</tspan></text>
+<text text-anchor="middle" fill="#A9A9A9" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="8.84167"><tspan x="1548" text-anchor="middle" y="855.92">Video Plays</tspan></text>
+<text text-anchor="middle" fill="#A9A9A9" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="8.84167"><tspan x="1548" text-anchor="middle" y="918.012">CTA Clicked</tspan></text>
+<text text-anchor="middle" fill="#E6E6E6" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="13.2625" font-weight="bold"><tspan x="1548" text-anchor="middle" y="753.923">6400</tspan></text>
+<text text-anchor="middle" fill="#E6E6E6" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="13.2625" font-weight="bold"><tspan x="1548" text-anchor="middle" y="815.279">4342</tspan></text>
+<text text-anchor="middle" fill="#E6E6E6" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="13.2625" font-weight="bold"><tspan x="1548" text-anchor="middle" y="877.381">2764</tspan></text>
+<text text-anchor="middle" fill="#E6E6E6" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="13.2625" font-weight="bold"><tspan x="1548" text-anchor="middle" y="941.704">2753</tspan></text>
+<text fill="#E6E6E6" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="10.3153" font-weight="bold"><tspan x="1373.62" y="683.869">Funnel Chart</tspan></text></svg>

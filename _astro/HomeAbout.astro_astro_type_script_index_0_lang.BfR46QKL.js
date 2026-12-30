@@ -1,1 +1,0 @@
-import{n,r,s as e,t}from"./env.DnqULX3s.js";var i=document.querySelector(`[data-between]`);if(i){let a=0;e(()=>{if(n()){i.style.removeProperty(`--close`);return}if(a===1)return;let e=i.getBoundingClientRect();a=Math.max(a,t()?1:r((innerHeight-e.top)/(innerHeight*.42+e.height/2))),i.style.setProperty(`--close`,String(+(1-(1-a)**3).toFixed(4)))})}

@@ -1,0 +1,1 @@
+if(!CSS.supports(`transform`,`scale(tan(atan2(1px, 2px)))`)&&`ResizeObserver`in window){let e=new ResizeObserver(e=>{e.forEach(({target:e,contentRect:t})=>e.style.setProperty(`--k`,String(t.width/1600)))});document.querySelectorAll(`.frame.is-html, .flow-screen.is-html`).forEach(t=>e.observe(t))}

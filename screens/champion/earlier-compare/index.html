@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head><meta name="robots" content="noindex, nofollow">
+<meta charset="utf-8">
+<meta name="viewport" content="width=1600">
+
+<title>Earlier version, 14 Oct 2026: steps or one board, compared</title>
+<style>
+:root{ --ink: #111827; --sub: #4b5563; --rule: #e5e7eb; --page: #f9fafb; --card: #fff; --indigo: #3730a3; --nav: #25238e; --tint: #eef2ff; --box: #e5e7eb; --boxe: #9ca3af; }
+*{ box-sizing: border-box; }
+body{ margin: 0px; background: var(--page); color: var(--ink); font: 14px / 1.45 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; }
+.wrap{ max-width: 1500px; margin: 0px auto; padding: 24px 16px 40px; }
+h1{ font-size: 22px; margin: 0px 0px 4px; }
+.lede{ color: var(--sub); margin: 0px 0px 20px; max-width: 960px; }
+.pair{ display: grid; grid-template-columns: 1fr 1fr; gap: 20px; }
+.frame{ background: var(--card); border: 1px solid var(--rule); min-width: 0px; }
+.frame > h2{ margin: 0px; padding: 10px 14px; font-size: 16px; border-bottom: 1px solid var(--rule); }
+.frame > h2 small{ font-weight: 400; color: var(--sub); }
+.nav{ height: 28px; background: var(--nav); color: rgb(255, 255, 255); font-size: 12px; padding: 6px 12px; }
+.hdr{ padding: 8px 12px; border-bottom: 1px solid var(--rule); display: flex; gap: 8px; align-items: center; flex-wrap: wrap; }
+.hdr b{ font-size: 15px; }
+.sp{ flex: 1 1 0%; }
+.btn{ border: 1px solid var(--indigo); color: var(--indigo); padding: 2px 8px; font-size: 12px; background: rgb(255, 255, 255); white-space: nowrap; }
+.btn.pri{ background: var(--indigo); color: rgb(255, 255, 255); }
+.facts{ padding: 6px 12px; font-size: 12px; color: var(--sub); border-bottom: 1px solid var(--rule); }
+.plan{ margin: 8px 12px; padding: 6px 10px; background: var(--tint); border: 1px solid rgb(199, 210, 254); display: flex; flex-wrap: wrap; gap: 8px; align-items: center; font-size: 12.5px; }
+.ctl{ padding: 0px 12px 6px; display: flex; gap: 6px; font-size: 12px; flex-wrap: wrap; }
+.seg{ border: 1px solid var(--boxe); padding: 1px 7px; }
+.seg.on{ background: var(--indigo); color: rgb(255, 255, 255); border-color: var(--indigo); }
+.steps{ display: grid; grid-template-columns: repeat(3, 1fr); border-bottom: 1px solid var(--rule); margin: 0px 12px 8px; font-size: 12.5px; }
+.steps div{ padding: 6px 8px; }
+.steps .on{ border-bottom: 3px solid var(--indigo); font-weight: 600; }
+.steps .ro{ color: var(--sub); }
+.steps em{ display: block; font-style: normal; font-size: 11px; color: var(--sub); font-weight: 400; }
+.body{ display: grid; grid-template-columns: minmax(0px, 1fr) 260px; gap: 8px; padding: 0px 12px 12px; }
+.board{ display: flex; flex-direction: column; gap: 6px; }
+.tr{ min-width: 0px; display: flex; align-items: center; gap: 6px; border: 1px solid var(--rule); padding: 5px 6px; font-size: 11px; }
+.tr .id{ width: 62px; font-weight: 600; }
+.tr .pool{ font-size: 10px; color: var(--sub); width: 48px; }
+.cab{ width: 22px; height: 26px; border: 1.5px solid var(--boxe); border-radius: 6px 2px 2px 6px; position: relative; background: none; }
+.cab::after{ content: ""; position: absolute; left: 3px; top: 5px; width: 5px; height: 14px; border: 1px solid var(--boxe); border-radius: 2px; }
+.bed{ flex: 1 1 0%; min-width: 0px; height: 30px; border: 1.5px solid var(--boxe); display: flex; gap: 2px; padding: 2px; }
+.bx{ background: var(--box); border: 1px solid var(--boxe); flex: 0 0 auto; height: 24px; }
+.bx.mv{ background: rgb(255, 255, 255); border: 1.5px dashed var(--indigo); }
+.bx.new{ outline: 2px solid var(--indigo); }
+.tr.freed{ opacity: 0.55; }
+.tr.freed .bed{ border-style: dashed; }
+.side{ border: 1px solid var(--rule); font-size: 12px; }
+.tabs{ display: flex; border-bottom: 1px solid var(--rule); font-size: 11.5px; flex-wrap: wrap; }
+.tabs span{ padding: 5px 6px; white-space: nowrap; }
+.tabs .on{ border-bottom: 2px solid var(--indigo); font-weight: 600; }
+.side p{ margin: 6px 8px; color: var(--sub); }
+.side ul{ margin: 4px 0px 8px; padding-left: 22px; }
+.note{ margin: 10px 12px 12px; font-size: 12.5px; border-top: 1px solid var(--rule); padding-top: 8px; }
+.note b{ color: var(--indigo); }
+.rec{ margin-top: 20px; background: var(--card); border: 1px solid var(--rule); padding: 12px 16px; max-width: 960px; }
+
+html,body{width:1600px;height:900px;overflow:hidden;margin:0}
+*,*::before,*::after{animation:none!important;transition:none!important;caret-color:transparent}
+
+</style>
+</head>
+<body inert=""><div style="width:1600px;height:900px;transform-origin:0 0;transform:scale(1.06) translate(-50px,-112px)">
+<div class="wrap">
+  <h1>D or E on the v2 flow (W13)</h1>
+  <p class="lede">The same moment in both: Kansas - Fall, Load-out, NCS, with a plan open (one item dragged to another trailer; packing
+  moved one more and freed a trailer). Wireframes: greys only, colours come at W14. Sample data invented.</p>
+
+  <div class="pair">
+    <section class="frame" aria-label="Layout D, steps">
+      <h2>D · Steps <small>- ① Going in · ② Pack &amp; fix · ③ Crew's view</small></h2>
+      <div class="nav">Champschedule</div>
+      <div class="hdr">‹ <b>Load Sheet - Kansas - Fall 2026</b> ⌄ › <span class="sp"></span><span class="btn">Undo</span><span class="btn">History</span><span class="btn">?</span></div>
+      <div class="facts">NCS · Sun 27 Sep · Load-out → Las Vegas - Fall · Shop → Kansas → Las Vegas → Shop</div>
+      <div class="steps">
+        <div class="ro">① Going in<em>15 + 5 trailers · 212 items (read only)</em></div>
+        <div class="on">② Pack &amp; fix<em>2 can't pack · plan open</em></div>
+        <div class="ro">③ Crew's view<em>20 trailers (read only)</em></div>
+      </div>
+      <div class="plan"><b>Plan:</b> 1 change · packing moves 1 more · frees DEMO-33 <span class="sp"></span><span class="btn">Compare…</span><span class="btn">Discard</span><span class="btn pri">Apply</span></div>
+      <div class="ctl"><span class="seg on">Load-out</span><span class="seg">Load-in</span> &nbsp; <span class="seg on">NCS 15</span><span class="seg">NOAPS 5</span><span class="seg">Extra 1</span> <span class="sp"></span><span class="btn">Repack…</span></div>
+      <div class="body">
+        <div class="board">
+          <div class="tr"><span class="id">DEMO-21</span><span class="pool">baseline</span><span class="cab"></span><span class="bed"><span class="bx" style="width:18%"></span><span class="bx mv" style="width:14%"></span><span class="bx" style="width:22%"></span></span></div>
+          <div class="tr"><span class="id">DEMO-24</span><span class="pool">baseline</span><span class="cab"></span><span class="bed"><span class="bx new" style="width:16%"></span><span class="bx" style="width:20%"></span><span class="bx new" style="width:12%"></span></span></div>
+          <div class="tr"><span class="id">DEMO-25</span><span class="pool">baseline</span><span class="cab"></span><span class="bed"><span class="bx" style="width:30%"></span><span class="bx" style="width:18%"></span></span></div>
+          <div class="tr freed"><span class="id">DEMO-33</span><span class="pool">baseline</span><span class="cab"></span><span class="bed"><span class="bx mv" style="width:14%"></span></span></div>
+        </div>
+        <div class="side"><div class="tabs"><span class="on">Problems</span><span>Item</span></div>
+          <p>2 can't pack · see where</p><p>Plan: what moves</p><ul><li>S09 TV box DEMO-21 → 24</li><li>S31 TV box DEMO-33 → 24</li><li>DEMO-33 freed</li></ul></div>
+      </div>
+      <p class="note"><b>What D asks:</b> two of its three steps only show the sheet. The plan lives in ②; in ① and ③ it's either hidden
+      (the planner reads the sheet without the change they are making) or its bar is repeated. A step to go through before the work.</p>
+    </section>
+
+    <section class="frame" aria-label="Layout E, board and panel">
+      <h2>E · Board + panel <small>- Summary &amp; problems · Item · Going in · Crew's view</small></h2>
+      <div class="nav">Champschedule</div>
+      <div class="hdr">‹ <b>Load Sheet - Kansas - Fall 2026</b> ⌄ › <span class="sp"></span><span class="btn">Undo</span><span class="btn">History</span><span class="btn">?</span></div>
+      <div class="facts">NCS · Sun 27 Sep · Load-out → Las Vegas - Fall · Shop → Kansas → Las Vegas → Shop</div>
+      <div class="plan"><b>Plan:</b> 1 change · packing moves 1 more · frees DEMO-33 <span class="sp"></span><span class="btn">Compare…</span><span class="btn">Discard</span><span class="btn pri">Apply</span></div>
+      <div class="ctl"><span class="seg on">Load-out</span><span class="seg">Load-in</span> &nbsp; <span class="seg on">NCS 15</span><span class="seg">NOAPS 5</span><span class="seg">Extra 1</span> <span class="sp"></span><span class="btn">Repack…</span></div>
+      <div class="body">
+        <div class="board">
+          <div class="tr"><span class="id">DEMO-21</span><span class="pool">baseline</span><span class="cab"></span><span class="bed"><span class="bx" style="width:18%"></span><span class="bx mv" style="width:14%"></span><span class="bx" style="width:22%"></span></span></div>
+          <div class="tr"><span class="id">DEMO-24</span><span class="pool">baseline</span><span class="cab"></span><span class="bed"><span class="bx new" style="width:16%"></span><span class="bx" style="width:20%"></span><span class="bx new" style="width:12%"></span></span></div>
+          <div class="tr"><span class="id">DEMO-25</span><span class="pool">baseline</span><span class="cab"></span><span class="bed"><span class="bx" style="width:30%"></span><span class="bx" style="width:18%"></span></span></div>
+          <div class="tr freed"><span class="id">DEMO-33</span><span class="pool">baseline</span><span class="cab"></span><span class="bed"><span class="bx mv" style="width:14%"></span></span></div>
+        </div>
+        <div class="side"><div class="tabs"><span class="on">Summary</span><span>Item</span><span>Going in</span><span>Crew's view</span></div>
+          <p><b style="color:var(--ink)">Packed from the pool</b><br>15 NCS · 5 NOAPS · 0 wheel · 1 extra (14 NCS after the plan)<br>212 items · 2 can't pack</p>
+          <p>Plan: what moves</p><ul><li>S09 TV box DEMO-21 → 24</li><li>S31 TV box DEMO-33 → 24</li><li>DEMO-33 freed</li></ul></div>
+      </div>
+      <p class="note"><b>What E asks:</b> nothing before the work: the board is open on arrival. The plan bar sits over the whole board
+      in every tab; Going in and Crew's view are one click away without leaving it. D's readiness card becomes the Summary tab.</p>
+    </section>
+  </div>
+
+  <div class="rec">
+    <b>Recommendation: E.</b> With no set-up task and nothing to submit, the work is one board with views around it, and plan mode
+    covers the whole board. Full reasoning in <a href="#">the flow brief v2</a>, §5.
+  </div>
+</div>
+
+
+</div></body>
+</html>
