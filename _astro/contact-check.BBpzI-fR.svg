@@ -23,7 +23,7 @@
 <path d="M436.559 4064.53H397.439C395.279 4064.53 393.527 4066.28 393.527 4068.44V4080.96C393.527 4083.12 395.279 4084.87 397.439 4084.87H436.559C438.719 4084.87 440.471 4083.12 440.471 4080.96V4068.44C440.471 4066.28 438.719 4064.53 436.559 4064.53Z" fill="#333333"/>
 <text fill="#E6E6E6" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="9.38866" font-weight="bold"><tspan x="410.114" y="4078.73">A4</tspan></text>
 <text fill="#E6E6E6" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="9.38866"><tspan x="447.471" y="4077.99">{Email} cannot be empty.</tspan></text>
-<text fill="#A9A9A9" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="9.38866" font-weight="500"><tspan x="393.527" y="4115.16">Contact 206 (ram@example.com) :</tspan></text>
+<text fill="#A9A9A9" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="9.38866" font-weight="500"><tspan x="393.527" y="4115.16">Contact 206 (ram@example) :</tspan></text>
 <path d="M436.559 4124.87H397.439C395.279 4124.87 393.527 4126.62 393.527 4128.78V4141.3C393.527 4143.46 395.279 4145.22 397.439 4145.22H436.559C438.719 4145.22 440.471 4143.46 440.471 4141.3V4128.78C440.471 4126.62 438.719 4124.87 436.559 4124.87Z" fill="#333333"/>
 <text fill="#E6E6E6" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="9.38866" font-weight="bold"><tspan x="404.833" y="4139.07">A206</tspan></text>
 <text fill="#E6E6E6" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="9.38866"><tspan x="447.471" y="4138.33">{Email} should be a valid email id.</tspan></text>
