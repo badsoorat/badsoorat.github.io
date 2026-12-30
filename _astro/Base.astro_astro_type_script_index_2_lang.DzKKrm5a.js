@@ -1,0 +1,1 @@
+import{n as e}from"./env.DnqULX3s.js";e()||document.querySelectorAll(`img[loading="lazy"]`).forEach(e=>{if(e.complete)return;let t=()=>e.classList.remove(`coming`);e.classList.add(`coming`),e.addEventListener(`load`,t,{once:!0}),e.addEventListener(`error`,t,{once:!0})});

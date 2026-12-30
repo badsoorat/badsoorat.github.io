@@ -1,0 +1,1 @@
+import{n,s as t}from"./env.DnqULX3s.js";var e=document.querySelector(`.foot-base img`);e&&t(()=>{let t=document.documentElement.scrollHeight-innerHeight-scrollY;t>innerHeight||e.style.setProperty(`--turn`,n()?`0deg`:`${t*-.12}deg`)});
